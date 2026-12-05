@@ -1,6 +1,7 @@
 # Alexandre Scrocaro Junior
 
 **Desenvolvedor Full Stack** · TypeScript, Next.js, Node.js · Agentic AI
+
 Brasil · Remoto
 
 Desenvolvedor full stack com 5 anos de experiência em TypeScript, React, Next.js e Node.js, construindo plataformas de pagamentos e de venda de ingressos em produção.
